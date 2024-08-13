@@ -2,4 +2,8 @@ name : Github Actions Demo
 run-name:${{github.actor}} is testing out Github Actions
 on:[push]
 jobs:
-   Explore-GitHub-Actions:
+   one-credit-session:
+   runs-on : ubuntu-latest
+   steps:
+       -name: learning commands
+        run:echo "docker cli commands"
